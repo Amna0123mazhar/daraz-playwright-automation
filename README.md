@@ -6,16 +6,22 @@
 - **Target Application:** [Daraz.pk](https://www.daraz.pk/)
 - **Framework & Pattern:** Playwright + JavaScript + Page Object Model (POM)
 
-## Project Structure
-- `pages/HomePage.js` — Homepage navigation and search actions
-- `pages/SearchResultsPage.js` — Brand/price filters, product count, open product
-- `pages/ProductDetailsPage.js` — Product details & Free Shipping verification
-- `tests/daraz.spec.js` — End-to-end automated test suite
-- `playwright.config.js` — Playwright test runner configuration
-- `package.json` — Project dependencies and npm scripts
+---
 
-## How to Run the Tests
-1. Install dependencies: `npm install`
-2. Install browser: `npx playwright install chromium`
-3. Run tests: `npm test`
-4. View HTML report: `npm run report`
+## Project Overview
+This repository contains an end-to-end UI automation suite for **Daraz.pk** built using **Playwright** and the **Page Object Model (POM)** design pattern. The automated test validates the complete user journey: homepage navigation, product search, brand filtering, price range filtering (`500–5000 PKR`), product count validation, opening product details, and checking Free Shipping availability.
+
+---
+
+## Project Structure
+```text
+daraz-playwright-automation/
+├── pages/
+│   ├── HomePage.js              # Homepage navigation and search actions
+│   ├── SearchResultsPage.js     # Brand/price filters, product count, open product
+│   └── ProductDetailsPage.js    # Product details & Free Shipping verification
+├── tests/
+│   └── daraz.spec.js            # End-to-end automated test suite
+├── playwright.config.js         # Playwright test runner configuration
+├── package.json                 # Project dependencies and npm scripts
+└── README.md                    # Setup and execution documentation
